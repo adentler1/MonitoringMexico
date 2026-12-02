@@ -1,90 +1,90 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:03:45.161181+01:00",
-  "run_id": "2026-12-01",
+  "generated_at": "2026-12-02T07:58:33.909408+01:00",
+  "run_id": "2026-12-02",
   "topics": {
     "banxicospf": {
       "series": [
         {
           "name": "AggregateConcernIndex",
-          "latest_date": "2026-10-01",
-          "latest_value": 2.3665212334498333,
+          "latest_date": "2026-11-01",
+          "latest_value": 2.2972465628623016,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "AnxiousIndex_SR14546",
-          "latest_date": "2026-10-01",
-          "latest_value": 21.7,
+          "latest_date": "2026-11-01",
+          "latest_value": 38.22,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "AnxiousIndex_SR14553",
-          "latest_date": "2026-10-01",
-          "latest_value": 20.0,
+          "latest_date": "2026-11-01",
+          "latest_value": 25.0,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "FX_diff_current",
-          "latest_date": "2026-10-01",
-          "latest_value": -0.12400000000000233,
+          "latest_date": "2026-11-01",
+          "latest_value": -0.10430000000000206,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "FX_diff_next",
-          "latest_date": "2026-10-01",
-          "latest_value": -0.1440000000000019,
+          "latest_date": "2026-11-01",
+          "latest_value": -0.02430000000000021,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "FX_diff_two_ahead",
-          "latest_date": "2026-10-01",
-          "latest_value": -0.18400000000000105,
+          "latest_date": "2026-11-01",
+          "latest_value": 0.015699999999998937,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         },
         {
           "name": "TopConcernAvg",
-          "latest_date": "2026-10-01",
-          "latest_value": 5.762280478493256,
+          "latest_date": "2026-11-01",
+          "latest_value": 4.884248751702225,
           "frequency": "monthly",
           "history_csv": "banxicospf.csv"
         }
       ],
       "predictions": [],
-      "noticeable_today": false,
+      "noticeable_today": true,
       "n_series": 7
     },
     "commodityprices": {
       "series": [
         {
           "name": "Brent Oil",
-          "latest_date": "2026-09-01",
-          "latest_value": 102.0180952380952,
+          "latest_date": "2026-10-01",
+          "latest_value": 108.4127272727,
           "frequency": "monthly",
           "history_csv": "commodityprices.csv"
         },
         {
           "name": "Copper",
-          "latest_date": "2026-09-01",
-          "latest_value": 14473.05590909091,
+          "latest_date": "2026-10-01",
+          "latest_value": 14507.9736363636,
           "frequency": "monthly",
           "history_csv": "commodityprices.csv"
         },
         {
           "name": "Corn",
-          "latest_date": "2026-09-01",
-          "latest_value": 236.9161241071429,
+          "latest_date": "2026-10-01",
+          "latest_value": 216.923334375,
           "frequency": "monthly",
           "history_csv": "commodityprices.csv"
         }
       ],
       "predictions": [],
-      "noticeable_today": false,
+      "noticeable_today": true,
       "n_series": 3
     },
     "consumerconfidence": {
@@ -149,19 +149,19 @@
       "predictions": [
         {
           "name": "CCI_Durables_specific",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-31",
           "latest_value": 2.36408659051959
         },
         {
           "name": "CCI_General",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-31",
           "latest_value": 1.3763389669075992
         },
         {
           "name": "CCI_Housing_specific",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-31",
           "latest_value": -0.03455352615053295
         }
@@ -276,35 +276,35 @@
         {
           "name": "EconomicPolicyUncertainty",
           "latest_date": "2026-11-01",
-          "latest_value": 7.089804186360567,
+          "latest_value": 7.08502024291498,
           "frequency": "monthly",
           "history_csv": "epu.csv"
         },
         {
           "name": "FiscalPolicy",
           "latest_date": "2026-11-01",
-          "latest_value": 3.713706954760297,
+          "latest_value": 3.7112010796221324,
           "frequency": "monthly",
           "history_csv": "epu.csv"
         },
         {
           "name": "MonetaryPolicy",
           "latest_date": "2026-11-01",
-          "latest_value": 4.051316677920324,
+          "latest_value": 4.048582995951417,
           "frequency": "monthly",
           "history_csv": "epu.csv"
         },
         {
           "name": "SovereignDebtCurrency",
           "latest_date": "2026-11-01",
-          "latest_value": 6.684672518568535,
+          "latest_value": 6.680161943319838,
           "frequency": "monthly",
           "history_csv": "epu.csv"
         },
         {
           "name": "TradePolicy",
           "latest_date": "2026-11-01",
-          "latest_value": 3.038487508440243,
+          "latest_value": 3.0364372469635628,
           "frequency": "monthly",
           "history_csv": "epu.csv"
         }
@@ -386,9 +386,9 @@
       "predictions": [
         {
           "name": "Filtered",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-11-01",
-          "latest_value": 9.010829463471032
+          "latest_value": 9.026572700826385
         }
       ],
       "noticeable_today": false,
@@ -398,22 +398,22 @@
       "series": [
         {
           "name": "Implied Inflation Spread",
-          "latest_date": "2026-11-30",
-          "latest_value": 0.37951529487456415,
+          "latest_date": "2026-12-01",
+          "latest_value": 0.42530308911080117,
           "frequency": "daily",
           "history_csv": "marketexpectations.csv"
         },
         {
           "name": "Nominal Spread",
-          "latest_date": "2026-11-30",
-          "latest_value": 1.5393902559406758,
+          "latest_date": "2026-12-01",
+          "latest_value": 1.5537952645994015,
           "frequency": "daily",
           "history_csv": "marketexpectations.csv"
         },
         {
           "name": "Real Spread",
-          "latest_date": "2026-11-30",
-          "latest_value": 1.1598749610661117,
+          "latest_date": "2026-12-01",
+          "latest_value": 1.1284921754886004,
           "frequency": "daily",
           "history_csv": "marketexpectations.csv"
         }
@@ -421,21 +421,21 @@
       "predictions": [
         {
           "name": "Implied Inflation Spread_model",
-          "reference_date": "2026-11-30",
-          "latest_date": "2026-11-30",
-          "latest_value": 0.44925689333644425
+          "reference_date": "2026-12-01",
+          "latest_date": "2026-12-01",
+          "latest_value": 0.44773094418013903
         },
         {
           "name": "Nominal Spread_model",
-          "reference_date": "2026-11-30",
-          "latest_date": "2026-11-30",
-          "latest_value": 1.546351110462097
+          "reference_date": "2026-12-01",
+          "latest_date": "2026-12-01",
+          "latest_value": 1.5445957139744915
         },
         {
           "name": "Real Spread_model",
-          "reference_date": "2026-11-30",
-          "latest_date": "2026-11-30",
-          "latest_value": 1.0970942171256528
+          "reference_date": "2026-12-01",
+          "latest_date": "2026-12-01",
+          "latest_value": 1.0968647697943525
         }
       ],
       "noticeable_today": true,
@@ -459,8 +459,8 @@
       "series": [
         {
           "name": "Bank funding",
-          "latest_date": "2026-12-01",
-          "latest_value": 0.15000000000000036,
+          "latest_date": "2026-12-02",
+          "latest_value": 0.10500000000000043,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
         },
@@ -494,15 +494,15 @@
         },
         {
           "name": "TIIE 28d",
-          "latest_date": "2026-12-01",
-          "latest_value": 0.42044999999999977,
+          "latest_date": "2026-12-02",
+          "latest_value": 0.43216666666666637,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
         },
         {
           "name": "TIIE 91d",
-          "latest_date": "2026-12-01",
-          "latest_value": 0.45669999999999966,
+          "latest_date": "2026-12-02",
+          "latest_value": 0.4685666666666668,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
         }
@@ -566,25 +566,25 @@
       "predictions": [
         {
           "name": "Inventory Index",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-01",
           "latest_value": 0.0923527911628478
         },
         {
           "name": "Labor Demand Index",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-01",
           "latest_value": -0.7114209208250438
         },
         {
           "name": "Productivity Index",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-01",
           "latest_value": 0.8623277669921836
         },
         {
           "name": "Sales Index",
-          "reference_date": "2026-12-01",
+          "reference_date": "2026-12-02",
           "latest_date": "2026-10-01",
           "latest_value": 1.2336469287089347
         }
@@ -596,22 +596,22 @@
       "series": [
         {
           "name": "amihud",
-          "latest_date": "2026-11-01",
-          "latest_value": 112.15477778646647,
+          "latest_date": "2026-12-01",
+          "latest_value": 38.834311681083975,
           "frequency": "monthly",
           "history_csv": "volatility.csv"
         },
         {
           "name": "parkinson_vol",
-          "latest_date": "2026-11-01",
-          "latest_value": 0.009346597848507218,
+          "latest_date": "2026-12-01",
+          "latest_value": 0.007915597648042713,
           "frequency": "monthly",
           "history_csv": "volatility.csv"
         },
         {
           "name": "risk_return",
-          "latest_date": "2026-11-01",
-          "latest_value": 0.13669481033840492,
+          "latest_date": "2026-12-01",
+          "latest_value": -0.388700868467029,
           "frequency": "monthly",
           "history_csv": "volatility.csv"
         }
