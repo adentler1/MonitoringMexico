@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:51:04.503795+01:00",
-  "run_id": "2026-12-06",
+  "generated_at": "2026-12-07T07:52:46.810516+01:00",
+  "run_id": "2026-12-07",
   "topics": {
     "banxicospf": {
       "series": [
@@ -149,19 +149,19 @@
       "predictions": [
         {
           "name": "CCI_Durables_specific",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-11-30",
           "latest_value": 2.2689880162370972
         },
         {
           "name": "CCI_General",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-11-30",
           "latest_value": 0.9001710910436864
         },
         {
           "name": "CCI_Housing_specific",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-11-30",
           "latest_value": -0.27025695328723837
         }
@@ -234,21 +234,21 @@
         {
           "name": "Informal Employment",
           "latest_date": "2026-07-01",
-          "latest_value": 54.58008809569434,
+          "latest_value": 54.4750424497562,
           "frequency": "quarterly",
           "history_csv": "employment.csv"
         },
         {
           "name": "Men",
-          "latest_date": "2026-07-01",
-          "latest_value": 2.823625551525493,
-          "frequency": "quarterly",
+          "latest_date": "2026-09-01",
+          "latest_value": 2.693454,
+          "frequency": "monthly",
           "history_csv": "employment.csv"
         },
         {
           "name": "Underemployed",
           "latest_date": "2026-07-01",
-          "latest_value": 10.304282528957186,
+          "latest_value": 10.043273435644506,
           "frequency": "quarterly",
           "history_csv": "employment.csv"
         },
@@ -261,9 +261,9 @@
         },
         {
           "name": "Women",
-          "latest_date": "2026-07-01",
-          "latest_value": 3.0205992971810347,
-          "frequency": "quarterly",
+          "latest_date": "2026-09-01",
+          "latest_value": 2.542452,
+          "frequency": "monthly",
           "history_csv": "employment.csv"
         }
       ],
@@ -386,7 +386,7 @@
       "predictions": [
         {
           "name": "Filtered",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-11-01",
           "latest_value": 9.028866470866845
         }
@@ -459,7 +459,7 @@
       "series": [
         {
           "name": "Bank funding",
-          "latest_date": "2026-12-05",
+          "latest_date": "2026-12-06",
           "latest_value": 0.038000000000000256,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
@@ -494,35 +494,35 @@
         },
         {
           "name": "TIIE 28d",
-          "latest_date": "2026-12-05",
-          "latest_value": 0.3732200000000008,
+          "latest_date": "2026-12-07",
+          "latest_value": 0.2043999999999997,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
         },
         {
           "name": "TIIE 91d",
-          "latest_date": "2026-12-05",
-          "latest_value": 0.40896000000000043,
+          "latest_date": "2026-12-07",
+          "latest_value": 0.23829999999999973,
           "frequency": "weekly",
           "history_csv": "nonfinanciallending.csv"
         }
       ],
       "predictions": [],
-      "noticeable_today": false,
+      "noticeable_today": true,
       "n_series": 7
     },
     "policywatch": {
       "series": [
         {
           "name": "relevant_publications",
-          "latest_date": "2026-11-30",
-          "latest_value": 14.0,
+          "latest_date": "2026-12-07",
+          "latest_value": 13.0,
           "frequency": "weekly",
           "history_csv": "policywatch.csv"
         }
       ],
       "predictions": [],
-      "noticeable_today": false,
+      "noticeable_today": true,
       "n_series": 1
     },
     "productivity": {
@@ -566,25 +566,25 @@
       "predictions": [
         {
           "name": "Inventory Index",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-10-01",
           "latest_value": 0.0923527911628478
         },
         {
           "name": "Labor Demand Index",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-10-01",
           "latest_value": -0.7114209208250438
         },
         {
           "name": "Productivity Index",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-10-01",
           "latest_value": 0.8623277669921836
         },
         {
           "name": "Sales Index",
-          "reference_date": "2026-12-06",
+          "reference_date": "2026-12-07",
           "latest_date": "2026-10-01",
           "latest_value": 1.2336469287089347
         }
